@@ -1,0 +1,23 @@
+{
+  "": "Aquifer code is hardcoded to *not* support lava, so this pack must use water aquifers and replace the water with lava; See https://gist.github.com/jacobsjo/0ce1f9d02e5c3e490e228ac5ad810482",
+  "type": "minecraft:disk",
+  "config": {
+    "half_height": 4,
+    "radius": 8,
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:lava",
+        "Properties": {
+          "level": "0"
+        }
+      }
+    },
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:water"
+      ]
+    }
+  }
+}
