@@ -1,2 +1,7 @@
+# Development
 .vscode/
 spyglass.json
+
+# Build
+build/
+__pycache__/
