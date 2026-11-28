@@ -1,0 +1,198 @@
+{
+  "attributes": {
+    "minecraft:audio/ambient_sounds": {
+      "additions": {
+        "sound": "minecraft:ambient.basalt_deltas.additions",
+        "tick_chance": 0.0111
+      },
+      "loop": "minecraft:ambient.basalt_deltas.loop",
+      "mood": {
+        "block_search_extent": 8,
+        "offset": 2.0,
+        "sound": "minecraft:ambient.basalt_deltas.mood",
+        "tick_delay": 6000
+      }
+    },
+    "minecraft:audio/background_music": {
+      "default": {
+        "max_delay": 24000,
+        "min_delay": 12000,
+        "sound": "minecraft:music.nether.basalt_deltas"
+      }
+    },
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:white_ash"
+        },
+        "probability": 0.118093334
+      }
+    ],
+    "minecraft:visual/fog_color": "#685f70"
+  },
+  "carvers": "minecraft:nether_cave",
+  "downfall": 0.0,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [
+      "overworldify:xz0_y-60",
+      "overworldify:xz0_y-52",
+      "overworldify:xz0_y-44",
+      "overworldify:xz0_y-36",
+      "overworldify:xz0_y-28",
+      "overworldify:xz0_y-20",
+      "overworldify:xz0_y-12",
+      "overworldify:xz0_y-4",
+      "overworldify:xz0_y4",
+      "overworldify:xz0_y12",
+      "overworldify:xz0_y20",
+      "overworldify:xz0_y28",
+      "overworldify:xz0_y36",
+      "overworldify:xz0_y44",
+      "overworldify:xz0_y52",
+      "overworldify:xz0_y60",
+      "overworldify:xz0_y68",
+      "overworldify:xz0_y76",
+      "overworldify:xz0_y84",
+      "overworldify:xz0_y92",
+      "overworldify:xz0_y100",
+      "overworldify:xz0_y108",
+      "overworldify:xz0_y116",
+      "overworldify:xz0_y124",
+      "overworldify:xz0_y132",
+      "overworldify:xz0_y140",
+      "overworldify:xz0_y148",
+      "overworldify:xz0_y156",
+      "overworldify:xz0_y164",
+      "overworldify:xz0_y172",
+      "overworldify:xz0_y180",
+      "overworldify:xz0_y188",
+      "overworldify:xz0_y196",
+      "overworldify:xz0_y204",
+      "overworldify:xz0_y212",
+      "overworldify:xz0_y220",
+      "overworldify:xz0_y228",
+      "overworldify:xz0_y236",
+      "overworldify:xz0_y244",
+      "overworldify:xz0_y252",
+      "overworldify:xz0_y260",
+      "overworldify:xz0_y268",
+      "overworldify:xz0_y276",
+      "overworldify:xz0_y284",
+      "overworldify:xz0_y292",
+      "overworldify:xz0_y300",
+      "overworldify:xz0_y308",
+      "overworldify:xz0_y316",
+      "overworldify:xz8_y-60",
+      "overworldify:xz8_y-52",
+      "overworldify:xz8_y-44",
+      "overworldify:xz8_y-36",
+      "overworldify:xz8_y-28",
+      "overworldify:xz8_y-20",
+      "overworldify:xz8_y-12",
+      "overworldify:xz8_y-4",
+      "overworldify:xz8_y4",
+      "overworldify:xz8_y12",
+      "overworldify:xz8_y20",
+      "overworldify:xz8_y28",
+      "overworldify:xz8_y36",
+      "overworldify:xz8_y44",
+      "overworldify:xz8_y52",
+      "overworldify:xz8_y60",
+      "overworldify:xz8_y68",
+      "overworldify:xz8_y76",
+      "overworldify:xz8_y84",
+      "overworldify:xz8_y92",
+      "overworldify:xz8_y100",
+      "overworldify:xz8_y108",
+      "overworldify:xz8_y116",
+      "overworldify:xz8_y124",
+      "overworldify:xz8_y132",
+      "overworldify:xz8_y140",
+      "overworldify:xz8_y148",
+      "overworldify:xz8_y156",
+      "overworldify:xz8_y164",
+      "overworldify:xz8_y172",
+      "overworldify:xz8_y180",
+      "overworldify:xz8_y188",
+      "overworldify:xz8_y196",
+      "overworldify:xz8_y204",
+      "overworldify:xz8_y212",
+      "overworldify:xz8_y220",
+      "overworldify:xz8_y228",
+      "overworldify:xz8_y236",
+      "overworldify:xz8_y244",
+      "overworldify:xz8_y252",
+      "overworldify:xz8_y260",
+      "overworldify:xz8_y268",
+      "overworldify:xz8_y276",
+      "overworldify:xz8_y284",
+      "overworldify:xz8_y292",
+      "overworldify:xz8_y300",
+      "overworldify:xz8_y308",
+      "overworldify:xz8_y316"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:delta",
+      "minecraft:small_basalt_columns",
+      "minecraft:large_basalt_columns"
+    ],
+    [],
+    [],
+    [
+      "minecraft:basalt_blobs",
+      "minecraft:blackstone_blobs",
+      "minecraft:spring_delta",
+      "minecraft:patch_fire",
+      "minecraft:patch_soul_fire",
+      "minecraft:glowstone_extra",
+      "minecraft:glowstone",
+      "minecraft:brown_mushroom_nether",
+      "minecraft:red_mushroom_nether",
+      "minecraft:ore_magma",
+      "minecraft:spring_closed_double",
+      "minecraft:ore_gold_deltas",
+      "minecraft:ore_quartz_deltas",
+      "minecraft:ore_ancient_debris_large",
+      "minecraft:ore_debris_small"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "maxCount": 2,
+        "minCount": 1,
+        "type": "minecraft:strider",
+        "weight": 60
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "maxCount": 1,
+        "minCount": 1,
+        "type": "minecraft:ghast",
+        "weight": 40
+      },
+      {
+        "maxCount": 5,
+        "minCount": 2,
+        "type": "minecraft:magma_cube",
+        "weight": 100
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 2.0
+}

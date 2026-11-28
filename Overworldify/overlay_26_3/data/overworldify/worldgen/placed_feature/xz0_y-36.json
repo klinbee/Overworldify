@@ -1,0 +1,17 @@
+{
+  "feature": "overworldify:water_to_lava",
+  "placement": [
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": -36
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ]
+}
