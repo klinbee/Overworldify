@@ -9,21 +9,14 @@
     "height": 384
   },
   "noise_router": {
-    "barrier": "overworldify:end/aquifer/barrier",
-    "fluid_level_floodedness": "overworldify:end/aquifer/fluid_level_floodedness",
-    "fluid_level_spread": "overworldify:end/aquifer/fluid_level_spread",
-    "lava": "overworldify:end/aquifer/lava",
-    "temperature": "overworldify:end/temperature",
-    "vegetation": "overworldify:end/vegetation",
-    "continents": "overworldify:end/continents",
-    "erosion": "overworldify:end/erosion",
-    "depth": "overworldify:end/depth",
-    "ridges": "overworldify:end/ridges",
-    "preliminary_surface_level": "overworldify:end/initial_density_without_jaggedness",
-    "final_density": "overworldify:end/final_density",
-    "vein_toggle": "overworldify:end/vein/toggle",
-    "vein_ridged": "overworldify:end/vein/ridged",
-    "vein_gap": "overworldify:end/vein/gap"
+    "temperature": 0.0,
+    "vegetation": 0.0,
+    "continents": 0.0,
+    "erosion": "minecraft:end/islands",
+    "depth": 0.0,
+    "ridges": 0.0,
+    "chunk_surface_level": "minecraft:overworld/chunk_surface_level",
+    "final_density": "minecraft:overworld/final_density"
   },
   "spawn_target": [],
   "material_rule": "minecraft:end"
