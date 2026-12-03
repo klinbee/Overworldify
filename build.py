@@ -5,6 +5,7 @@ from pathlib import Path
 from string import Template
 from beet import Context, DataPack, TextFile
 from beet.contrib.worldgen import (
+    DimensionType,
     WorldgenDensityFunction,
     WorldgenConfiguredCarver,
     WorldgenCarver,
@@ -13,7 +14,8 @@ from beet.contrib.worldgen import (
     WorldgenPlacedFeature,
     WorldgenBiome,
     WorldgenNoiseSettings,
-    WorldgenMaterialRule
+    WorldgenMaterialRule,
+    WorldgenStructure
 )
 
 
@@ -26,6 +28,7 @@ WRAPPER = ROOT / "wrapper"
 def beet_default(ctx: Context):
 
     Overworldify = DataPack(path=SOURCE / "overworldify", extend_namespace=[
+        DimensionType,
         WorldgenDensityFunction,
         WorldgenConfiguredCarver,
         WorldgenCarver,
@@ -34,8 +37,8 @@ def beet_default(ctx: Context):
         WorldgenPlacedFeature,
         WorldgenBiome,
         WorldgenNoiseSettings,
-        WorldgenMaterialRule
-        
+        WorldgenMaterialRule,
+        WorldgenStructure
     ], extend_extra={"LICENSE": TextFile})
     Overworldify.name = "Overworldify"
 
