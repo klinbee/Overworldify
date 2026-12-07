@@ -5,28 +5,12 @@ from pathlib import Path
 def generate_placed_feature(y, xz_spread, feature_name, version="1.20"):
     """Template for `placed_feature` at set `y_level` w/ set `xz_spread`"""
     if version == "26.3":
-        if xz_spread == 0:
-            offset = {
-                "type": "minecraft:offset",
-                "x": 0,
-                "y": 0,
-                "z": 0
-            }
-        else:
-            offset = {
-                "type": "minecraft:offset",
-                "x": {
-                    "type": "minecraft:uniform",
-                    "max_inclusive": int(xz_spread),
-                    "min_inclusive": -int(xz_spread)
-                },
-                "y": 0,
-                "z": {
-                    "type": "minecraft:uniform",
-                    "max_inclusive": int(xz_spread),
-                    "min_inclusive": -int(xz_spread)
-                }
-            }
+        offset = {
+            "type": "minecraft:offset",
+            "x": int(xz_spread),
+            "y": 0,
+            "z": int(xz_spread)
+        }
         return {
             "feature": feature_name,
             "placement": [
@@ -104,7 +88,7 @@ def save_features_to_files(features, directory):
     return files_created
 
 if __name__ == "__main__":
-    out_dir = Path(__file__).parent.parent.parent / "Overworldify" / "overlay_26_3" / "data" / "overworldify" / "worldgen" / "placed_feature"
+    out_dir = Path(__file__).parent.parent.parent / "src" / "overworldify" / "overlay_26_3" / "data" / "overworldify" / "worldgen" / "placed_feature"
     feats_26_3 = generate_placed_features_for_range(
         layer_height=8,
         total_range=(-64, 320),
